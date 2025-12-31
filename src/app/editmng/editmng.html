@@ -1,0 +1,27 @@
+<app-header/>
+
+<div class="container-fluid d-flex align-items-center flex-column" style="min-height: 70dvh;">
+    <h2 class="text-center">Update Manager</h2>
+    <div class="w-75 p-3 border border-3 shadow">
+        <div class="form-group mb-3">
+            Name :
+            <input type="text" name="name" [(ngModel)]="manager.name"  class="form-control">
+        </div>
+        <div class="form-group mb-3">
+            Age :
+            <input type="int" name="age" [(ngModel)]="manager.age"  class="form-control">
+        </div>
+        <div class="form-group mb-3">
+            Address :
+            <textarea name="address" id="" [(ngModel)]="manager.address"  class="form-control"></textarea>
+        </div>
+        <div class="d-flex justify-content-between">
+            <button class="btn btn-success" >Update</button>
+            <a routerLink="/list" class="btn btn-danger">Go Back</a>
+        </div>
+    </div>
+
+</div>
+
+
+<app-footer/>
